@@ -40,9 +40,14 @@ public class SecurityConfig {
                         .requestMatchers(
                                 "/auth/**",
                                 "/error",
+                                "/v3/api-docs",
                                 "/v3/api-docs/**",
+                                "/swagger-ui",
                                 "/swagger-ui/**",
                                 "/swagger-ui.html",
+                                "/swagger-resources",
+                                "/swagger-resources/**",
+                                "/webjars/**",
                                 "/actuator/health",
                                 "/actuator/health/**",
                                 "/actuator/prometheus"
