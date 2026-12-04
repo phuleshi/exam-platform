@@ -4,7 +4,7 @@ Hệ thống thi trắc nghiệm trực tuyến full-stack được xây dựng 
 
 ---
 
-## ✨ Tính Năng Chính
+## ✨ Tính Năng Chính hello
 
 - **Xác thực & Phân quyền (RBAC):** Đăng ký, đăng nhập bằng JWT (`ADMIN`, `TEACHER`, `STUDENT`).
 - **Quản lý Lớp học & Bài thi:** Tạo/chỉnh sửa lớp học, gán sinh viên, tạo đề thi, quản lý ngân hàng câu hỏi và đáp án.
